@@ -2,8 +2,9 @@
   {
     "id": 1,
     "title": "Підготувати конспект лекції 2",
-    "completed": true,
+    "completed": false,
     "dueDate": "2026-09-15"
+    "priority": "medium"
   },
   {
     "id": 2,
