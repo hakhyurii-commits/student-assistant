@@ -20,7 +20,7 @@
   {
     "id": 4,
     "title": "Перевірити валідність data/tasks.json та завантажити зміни на GitHub",
-    "completed": true,
+    "completed": false,
     "dueDate": "2026-12-05"
   }
 ]
